@@ -3,7 +3,7 @@ Worldyssey 是一款 3D 网格推箱子解谜游戏：每一关由最多四个�
 
 这里记录游戏的规则设计和主要系统的实现思路。项目概况、操作和运行方法见仓库 [README](https://github.com/lrysn000/Worldyssey)。
 
-<img width="1300" height="800" alt="mainMenu" src="https://github.com/user-attachments/assets/ff8689f1-4dec-4fd7-ad5d-d85683639900" />
+<img width="1300" height="640" alt="mainMenu" src="https://github.com/user-attachments/assets/ff8689f1-4dec-4fd7-ad5d-d85683639900" />
 
 ![Worldyssey 春夏秋冬四季世界](https://raw.githubusercontent.com/wiki/lrysn000/Worldyssey/Media/hero.png)
 
