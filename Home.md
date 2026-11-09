@@ -1,5 +1,7 @@
 # Worldyssey Wiki
 
+![Worldyssey 春夏秋冬四季世界](https://raw.githubusercontent.com/wiki/lrysn000/Worldyssey/Media/hero.png)
+
 Worldyssey 是一款 3D 网格推箱子解谜游戏：每一关由最多四个季节世界叠在一起，目标箱子在所有世界同步存在，墙和传送箱子只属于某一个世界。玩家借助成对的传送箱子在世界之间穿梭，把箱子推到终点。
 
 这里记录游戏的规则设计和主要系统的实现思路。项目概况、操作和运行方法见仓库 [README](https://github.com/lrysn000/Worldyssey)。
@@ -15,6 +17,10 @@ Worldyssey 是一款 3D 网格推箱子解谜游戏：每一关由最多四个�
 | [[可解性检查]] | 编辑器里判断关卡能否通关的搜索算法与局面合并 |
 | [[关卡编辑器与工具链]] | 游戏内关卡编辑器，以及生成场景、UI、内容的编辑器工具 |
 | [[表现层]] | 截图式传送转场、伙伴合成、季节世界、风格化渲染 |
+
+## 关卡选择
+
+![关卡选择界面](https://raw.githubusercontent.com/wiki/lrysn000/Worldyssey/Media/level-select.png)
 
 ## 数字
 
